@@ -1,0 +1,23 @@
+---
+layout: default
+title: Home
+---
+
+<section class="hero">
+  <h2>Welcome to my blog ✨</h2>
+  <p>This blog was built using HTML + CSS with Jekyll (a static site generator).</p>
+</section>
+
+<section>
+  <h3>Recent Posts</h3>
+
+  <div class="post-list">
+    {% for post in site.posts %}
+      <div class="post-card">
+        <h4><a href="{{ post.url }}">{{ post.title }}</a></h4>
+        <p class="small">{{ post.date | date: "%B %d, %Y" }}</p>
+        <p>{{ post.excerpt }}</p>
+      </div>
+    {% endfor %}
+  </div>
+</section>
